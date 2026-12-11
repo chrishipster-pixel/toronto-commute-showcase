@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#06111e">
+  <meta name="description" content="Toronto Commute is an independently developed automated mobility broadcast prototype bringing together Toronto traffic, transit, weather, cameras and open civic data.">
+  <meta property="og:title" content="Toronto Commute | A city in motion">
+  <meta property="og:description" content="An automated, open-data-powered mobility broadcast prototype for the Greater Toronto Area.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero.webp">
+  <title>Toronto Commute | A city in motion</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="topbar"><div class="container">
+  <a href="#top" aria-label="Toronto Commute home" class="brand"><img src="assets/logo.webp" alt="Toronto Commute" width="1040" height="340"></a>
+  <nav class="topnav" aria-label="Page navigation"><a href="#about">The idea</a><a href="#gallery">Screenshots</a><a href="#data">Data sources</a></nav>
+</div></header>
+<main id="main">
+<div id="top" class="container">
+  <div class="hero">
+    <div class="eyebrow"><span class="dot" aria-hidden="true"></span> Independent civic technology <span aria-hidden="true">/</span> Prototype developed in 2026</div>
+    <h1>Toronto moves.<br><em>We make it visible.</em></h1>
+    <p class="lede">Traffic. Transit. Road closures. Weather. Cameras. One continuously updated, television-style view of how the Greater Toronto Area is moving.</p>
+    <p><span class="pill">2026 PROTOTYPE · PUBLIC BROADCAST IN DEVELOPMENT</span></p>
+    <div class="actions"><a class="btn" href="#gallery">Explore the broadcast</a><a class="btn ghost" href="#data">See the open data behind it</a></div>
+    <figure class="hero-frame"><img src="assets/hero.webp" alt="Toronto Commute broadcast prototype showing highway traffic camera on the Main Stage, traffic incident list and commute conditions" width="1680" height="945" fetchpriority="high"><figcaption><span>Actual Toronto Commute prototype capture · November 2026</span><span>Recorded example, not live traffic information</span></figcaption></figure>
+  </div>
+  <div class="stripe">Traffic and transit, presented for people</div>
+</div>
+<section id="about"><div class="container">
+  <div class="sectionhead"><div class="kicker">The idea</div><h2>Turn fragmented public data into a coherent citywide update.</h2><p>Information about moving around Toronto lives in different feeds, maps and agency updates. Toronto Commute brings them into one automated visual format designed to be useful without requiring viewers to operate an app.</p></div>
+  <div class="features">
+    <article class="feature"><div class="icon" aria-hidden="true">01</div><h3>Live mobility context</h3><p>Traffic conditions, road restrictions, travel times, TTC and GO Transit service, weather and cycling information in a single broadcast-style program.</p></article>
+    <article class="feature"><div class="icon" aria-hidden="true">02</div><h3>Automated programming</h3><p>A software-driven director sequences regional maps, incident views, transport updates and traffic cameras, with special scenes for major incidents.</p></article>
+    <article class="feature"><div class="icon" aria-hidden="true">03</div><h3>Designed to be watched</h3><p>Readable typography, concise rotating story cards and clear source attribution help turn complex feeds into information that makes sense on a screen.</p></article>
+  </div>
+</div></section>
+<section id="gallery"><div class="container">
+  <div class="sectionhead"><div class="kicker">Inside the prototype</div><h2>What the broadcast looks like.</h2><p>Real screenshots from a working local prototype. Select any image to view it at full size.</p></div>
+  <div class="gallery">
+    <figure class="shot"><a href="assets/traffic.webp" target="_blank" rel="noopener"><img src="assets/traffic.webp" alt="East Toronto traffic map with road restrictions and a selected traffic camera" loading="lazy" width="1680" height="945"></a><figcaption><strong>Traffic and incident mapping</strong><span>Regional maps, road restrictions and context cameras.</span></figcaption></figure>
+    <figure class="shot"><a href="assets/ttc.webp" target="_blank" rel="noopener"><img src="assets/ttc.webp" alt="TTC rail status and streetcar and bus positions on an interactive map" loading="lazy" width="1680" height="945"></a><figcaption><strong>TTC Right Now</strong><span>Transit vehicles, rapid-transit line status and service impacts.</span></figcaption></figure>
+    <figure class="shot"><a href="assets/go.webp" target="_blank" rel="noopener"><img src="assets/go.webp" alt="Regional GO rail network overview with coloured train markers" loading="lazy" width="1680" height="945"></a><figcaption><strong>GO Transit regional rail</strong><span>Real-time train positions and network-level service information.</span></figcaption></figure>
+    <figure class="shot"><a href="assets/upcoming.webp" target="_blank" rel="noopener"><img src="assets/upcoming.webp" alt="Coming Up broadcast board showing scheduled future roadworks" loading="lazy" width="1680" height="945"></a><figcaption><strong>Coming Up</strong><span>Planned road restrictions, grouped by upcoming time windows.</span></figcaption></figure>
+    <figure class="shot"><a href="assets/weather.webp" target="_blank" rel="noopener"><img src="assets/weather.webp" alt="GTA precipitation radar map with commute weather conditions" loading="lazy" width="1680" height="945"></a><figcaption><strong>Weather and road conditions</strong><span>Rainfall radar and weather conditions in commute context.</span></figcaption></figure>
+    <figure class="shot"><a href="assets/travel.webp" target="_blank" rel="noopener"><img src="assets/travel.webp" alt="Toronto travel time board with traffic overlay on a road map" loading="lazy" width="1680" height="945"></a><figcaption><strong>Travel times</strong><span>Corridor comparisons and network conditions at a glance.</span></figcaption></figure>
+  </div>
+</div></section>
+<section id="data"><div class="container">
+  <div class="sectionhead"><div class="kicker">Open data at work</div><h2>Built on public information.</h2><p>Toronto Commute integrates City of Toronto geospatial and mobility data with transportation agency feeds and contextual mapping and weather services.</p></div>
+  <div class="data-sources">
+    <div class="data-card"><h3>City of Toronto open data</h3><p>Municipal datasets are central to the prototype's roadwork, camera and cycling coverage.</p><ul class="source-links">
+    <li><a href="https://open.toronto.ca/dataset/road-restrictions/" target="_blank" rel="noopener">Road Restrictions</a> (current and planned closures)</li>
+    <li><a href="https://open.toronto.ca/dataset/traffic-cameras/" target="_blank" rel="noopener">Traffic Cameras</a></li>
+    <li><a href="https://open.toronto.ca/dataset/cycling-network/" target="_blank" rel="noopener">Cycling Network</a></li>
+    </ul></div>
+    <div class="data-card"><h3>Complementary sources</h3><p>Additional feeds provide the broader Greater Toronto Area picture.</p><ul class="source-links">
+    <li>TTC transit schedule and real-time service information</li>
+    <li>Metrolinx / GO Transit open API</li>
+    <li>Ontario 511 road incidents and highway cameras</li>
+    <li>Bike Share Toronto and public weather feeds</li>
+    </ul></div>
+  </div>
+  <div class="notice"><strong>A working prototype, not a live public traffic service.</strong><p>Developed in 2026, Toronto Commute is being refined for a planned public broadcast. The images on this page are historical demonstration captures. The system is independently developed and is not an official City of Toronto, TTC, or Metrolinx information service. Operational information should always be confirmed with the originating agency.</p></div>
+</div></section>
+</main>
+<footer class="footer"><div class="container"><span><strong>TORONTO COMMUTE</strong> · Open-data-powered mobility broadcasting</span><span>Independent project · Prototype 2026</span></div></footer>
+</body></html>
